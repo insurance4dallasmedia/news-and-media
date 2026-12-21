@@ -1,0 +1,312 @@
+{
+  "schema": 1,
+  "feeds": {
+    "dallas-NewsArticles": {
+      "checked": 1797874150,
+      "items": [
+        {
+          "title": "Child-Only Health Insurance in Dallas Without Parent Coverage: Guide Released",
+          "stamp": 1797708015,
+          "url": "https://markets.financialcontent.com/pennwell.hydroworld/news/article/marketersmedia-2026-12-19-child-only-health-insurance-in-dallas-without-parent-coverage-guide-released",
+          "summary": "Insurance4Dallas releases a Dallas guide on child-only health insurance, covering eligibility, enrollment timing, Marketplace rules, and cost comparisons for parents who need coverage for a child but not themselves."
+        },
+        {
+          "title": "Dallas PPO Health Insurance: Zero Marketplace PPOs Found in Dallas County",
+          "stamp": 1797705873,
+          "url": "https://markets.financialcontent.com/pennwell.hydroworld/news/article/marketersmedia-2026-12-19-dallas-ppo-health-insurance-zero-marketplace-ppos-found-in-dallas-county",
+          "summary": "Insurance4Dallas finds zero PPO plans among 137 2027 Marketplace options in Dallas County, only HMOs, EPOs and POS plans. Residents seeking PPO flexibility are urged to check employer coverage and compare available plans."
+        },
+        {
+          "title": "Group Health Insurance Cost Per Employee in Dallas TX: Guide Released",
+          "stamp": 1797703905,
+          "url": "https://markets.financialcontent.com/pennwell.hydroworld/news/article/marketersmedia-2026-12-19-group-health-insurance-cost-per-employee-in-dallas-tx-guide-released",
+          "summary": "Insurance4Dallas releases a guide on group health insurance cost per employee, helping Dallas small-business owners compare plan rules, staff costs, and provider networks ahead of renewal and open enrollment budgeting decisions."
+        }
+      ]
+    },
+    "dallas-BlogPosts": {
+      "checked": 1797875751,
+      "items": [
+        {
+          "title": "Texas Health Insurance Companies Not Impressing Americans in 2021 Study",
+          "stamp": 1797872030,
+          "url": "",
+          "summary": "Rick Thornton, a health insurance broker in Texas, says a report found that Americans of color are still struggling to afford healthcare even though they have more access than ever to affordable healthcare coverage."
+        },
+        {
+          "title": "Texas health insurance faces major changes with upcoming healthcare legislation.",
+          "stamp": 1797872030,
+          "url": "https://www.evernote.com/shard/s677/sh/1a49a15f-635e-462a-8ddd-40e7e3c43a01/9131fc66372af90262e7b03e2fefde03",
+          "summary": "Rick Thornton, a health insurance broker in Texas says Blue-state lawmakers are in the process of negotiating and writing legislation that could reshape healthcare as everyone knows it moving forward."
+        },
+        {
+          "title": "Health Insurance in Dallas still needs internal overhauls after high court ruling",
+          "stamp": 1797872030,
+          "url": "",
+          "summary": "Rick Thornton, a Dallas health insurance agent, says the Affordable Care Act doesn’t need to go anywhere, especially after the latest high court win. But those who think the bill is flawless are sorely mistaken."
+        }
+      ]
+    },
+    "dallas-Podcasts": {
+      "checked": 1797875718,
+      "items": [
+        {
+          "title": "Health Insurance in Dallas still needs internal overhauls after high court ruling",
+          "stamp": 1797872037,
+          "url": "https://ampifire-ugr.ams3.cdn.digitaloceanspaces.com/files/podcasts/22595.mp3",
+          "summary": ""
+        },
+        {
+          "title": "Health Insurance in Dallas Remains Unchanged Thanks To High Court Ruling",
+          "stamp": 1797872037,
+          "url": "https://ampifire-ugr.ams3.cdn.digitaloceanspaces.com/files/podcasts/22428.mp3",
+          "summary": ""
+        },
+        {
+          "title": "Dallas group health insurance receives game-changing news with new bill being introduced",
+          "stamp": 1797872037,
+          "url": "https://ampifire-ugr.ams3.cdn.digitaloceanspaces.com/files/podcasts/20538.mp3",
+          "summary": ""
+        }
+      ]
+    },
+    "dallas-Slideshows": {
+      "checked": 1797875766,
+      "items": [
+        {
+          "title": "Enrollments increase for Small Business Health insurance in Dallas With New Hire",
+          "stamp": 1797872037,
+          "url": "",
+          "summary": "Rick Thornton, a Dallas group health insurance agent, says that officials are excited that President Biden just picked Chiquita Brooks-LaSure to lead the Centers for Medicare and Medicaid Services."
+        },
+        {
+          "title": "Dallas group health insurance receives game-changing news with new bill being introduced",
+          "stamp": 1797872037,
+          "url": "",
+          "summary": "Rick Thornton, a group health insurance agent in Dallas, says new public option insurance bill pitched by blue-state lawmakers is a bold step toward universal coverage and lower healthcare costs."
+        },
+        {
+          "title": "Health Insurance in Dallas Remains Unchanged Thanks To High Court Ruling",
+          "stamp": 1797872037,
+          "url": "",
+          "summary": "Rick Thornton, a health insurance agent in Dallas, says the high court’s decision to dismiss challenges to the Affordable Care Act is a blessing for millions of uninsured Americans."
+        }
+      ]
+    },
+    "dallas-Infographics": {
+      "checked": 1797875783,
+      "items": [
+        {
+          "title": "Texas health insurance faces major changes with upcoming healthcare legislation.",
+          "stamp": 1797866155,
+          "url": "https://ampifire.com/infographics/image/1115",
+          "summary": ""
+        },
+        {
+          "title": "Texas Health Insurance Companies Not Impressing Americans in 2021 Study",
+          "stamp": 1797866155,
+          "url": "https://ampifire.com/infographics/image/1114",
+          "summary": ""
+        },
+        {
+          "title": "Child Only Health Insurance Dallas Draws Attention Amid Healthcare Reform Debate",
+          "stamp": 1794613832,
+          "url": "https://ampifire.com/infographics/image/72674",
+          "summary": ""
+        }
+      ]
+    },
+    "dallas-VideoPrs": {
+      "checked": 1797875796,
+      "items": [
+        {
+          "title": "Child-Only Health Insurance in Dallas: Check This Before You Buy",
+          "stamp": 1794681000,
+          "url": "https://clientcabin.com/files/video_rendered_files/142855.mp4",
+          "summary": ""
+        },
+        {
+          "title": "Does Your PPO Cover That Medical Device? Check First",
+          "stamp": 1794681000,
+          "url": "https://clientcabin.com/files/video_rendered_files/142849.mp4",
+          "summary": ""
+        }
+      ]
+    },
+    "austin-NewsArticles": {
+      "checked": 1797875993,
+      "items": [
+        {
+          "title": "Texas Catastrophic Health Insurance: How to Avoid Coverage Gaps, Penalties",
+          "stamp": 1797709029,
+          "url": "https://markets.financialcontent.com/pennwell.hydroworld/news/article/marketersmedia-2026-12-19-texas-catastrophic-health-insurance-how-to-avoid-coverage-gaps-penalties",
+          "summary": "Insurance4Dallas (Austin) helps Texas adults under 30 evaluate catastrophic health insurance options, check Marketplace eligibility, and meet enrollment deadlines to avoid coverage gaps ahead of 2027 effective dates."
+        },
+        {
+          "title": "Catastrophic Health Insurance Texas in Focus as Workplace Regulations Evolve",
+          "stamp": 1797128823,
+          "url": "https://markets.financialcontent.com/pennwell.hydroworld/news/article/marketersmedia-2026-12-13-catastrophic-health-insurance-texas-in-focus-as-workplace-regulations-evolve",
+          "summary": "Changing workplace regulations and employment arrangements highlight the importance of accessible health insurance coverage. Evaluating catastrophic and comprehensive medical insurance options can help eligible individuals manage unexpected healthcare expenses, maintain coverage continuity, and strengthen financial security amid evolving employment conditions."
+        },
+        {
+          "title": "Texas Teacher Health Insurance Responds to Medicaid Coverage Changes",
+          "stamp": 1790813591,
+          "url": "https://markets.financialcontent.com/pennwell.hydroworld/news/article/marketersmedia-2026-11-6-texas-teacher-health-insurance-responds-to-medicaid-coverage-changes",
+          "summary": "Changing Medicaid eligibility rules are prompting greater focus on renewal requirements, coverage continuity, employer-sponsored benefits, and alternative insurance options for individuals navigating possible changes in public health coverage."
+        }
+      ]
+    },
+    "austin-BlogPosts": {
+      "checked": 1797876011,
+      "items": [
+        {
+          "title": "Austin Group Health Insurance Under Scrutiny By Lawmakers Who Question Overspending",
+          "stamp": 1797875437,
+          "url": "https://www.dailymoss.com/austin-group-health-insurance-under-scrutiny-by-lawmakers-who-question-overspending/",
+          "summary": "Rick Thornton, a group health insurance agent in Austin, said lawmakers feel that while many Americans are getting the healthcare coverage they need, gross overspending and limited oversight is inflating national debt."
+        },
+        {
+          "title": "Texas Teacher Health Insurance Responds to Medicaid Coverage Changes",
+          "stamp": 1790813591,
+          "url": "https://telegra.ph/Texas-Teacher-Health-Insurance-Responds-to-Medicaid-Coverage-Changes-11-09",
+          "summary": "Changing Medicaid eligibility rules are prompting greater focus on renewal requirements, coverage continuity, employer-sponsored benefits, and alternative insurance options for individuals navigating possible changes in public health coverage."
+        },
+        {
+          "title": "Austin Group Health Insurance Gains Focus as Coverage Rules Shift",
+          "stamp": 1790632130,
+          "url": "https://telegra.ph/Austin-Group-Health-Insurance-Gains-Focus-as-Coverage-Rules-Shift-10-30",
+          "summary": "Changes in public health coverage are increasing attention on employer-sponsored insurance, hospital finances, and access to care as businesses and workers consider coverage stability, provider networks, and long-term healthcare costs."
+        }
+      ]
+    },
+    "austin-Podcasts": {
+      "checked": 1797876025,
+      "items": [
+        {
+          "title": "Austin Group Health Insurance Under Scrutiny By Lawmakers Who Question Overspending",
+          "stamp": 1797873283,
+          "url": "https://ampifire-ugr.ams3.cdn.digitaloceanspaces.com/files/podcasts/20759.mp3",
+          "summary": ""
+        },
+        {
+          "title": "Texas Teacher Health Insurance Responds to Medicaid Coverage Changes",
+          "stamp": 1790813591,
+          "url": "https://ampifire-ugr.ams3.cdn.digitaloceanspaces.com/files/podcasts/97518.mp3",
+          "summary": ""
+        },
+        {
+          "title": "Austin Group Health Insurance Gains Focus as Coverage Rules Shift",
+          "stamp": 1790632130,
+          "url": "https://ampifire-ugr.ams3.cdn.digitaloceanspaces.com/files/podcasts/97360.mp3",
+          "summary": ""
+        }
+      ]
+    },
+    "austin-Slideshows": {
+      "checked": 1797876037,
+      "items": [
+        {
+          "title": "Austin Group Health Insurance Under Scrutiny By Lawmakers Who Question Overspending",
+          "stamp": 1797875442,
+          "url": "",
+          "summary": "Rick Thornton, a health insurance agent in Austin, thinks lawmakers are too caught up in how the government will offset the expansion of premium tax credits than actually looking at how they are helping Americans."
+        },
+        {
+          "title": "Texas Teacher Health Insurance Responds to Medicaid Coverage Changes",
+          "stamp": 1790813591,
+          "url": "",
+          "summary": "You could lose Medicaid coverage without knowing it - but Texas teachers have a window to act. Eligibility reviews now require updated documentation, and missing deadlines risks care interruptions affecting thousands."
+        },
+        {
+          "title": "Austin Group Health Insurance Gains Focus as Coverage Rules Shift",
+          "stamp": 1790632130,
+          "url": "",
+          "summary": "Coverage rules in Austin are tightening, making medical insurance harder to maintain. Discover how group health plans might protect your employees' access to care while streamlining benefits administration for your business."
+        }
+      ]
+    },
+    "austin-Infographics": {
+      "checked": 1797876047,
+      "items": [
+        {
+          "title": "Texas Teacher Health Insurance Responds to Medicaid Coverage Changes",
+          "stamp": 1790813591,
+          "url": "https://ampifire.com/infographics/image/70041",
+          "summary": ""
+        },
+        {
+          "title": "Austin Group Health Insurance Gains Focus as Coverage Rules Shift",
+          "stamp": 1790632130,
+          "url": "https://ampifire.com/infographics/image/69883",
+          "summary": ""
+        },
+        {
+          "title": "Private Health Insurance Austin Faces New Focus on Marketplace Oversight",
+          "stamp": 1790281510,
+          "url": "https://ampifire.com/infographics/image/69635",
+          "summary": ""
+        }
+      ]
+    },
+    "austin-VideoPrs": {
+      "checked": 1797876059,
+      "items": [
+        {
+          "title": "Texas Teachers: How Medicaid Changes Are Reshaping Your Health Coverage",
+          "stamp": 1793989800,
+          "url": "https://vimeo.com/1244358335",
+          "summary": ""
+        },
+        {
+          "title": "Is Your Austin Group Health Plan Non-Compliant? Rules Just Changed",
+          "stamp": 1793125800,
+          "url": "https://vimeo.com/1239953844",
+          "summary": ""
+        }
+      ]
+    },
+    "irving-NewsArticles": {
+      "checked": 1797875879,
+      "items": [
+        {
+          "title": "Child-Only Health Insurance in Irving: Options When Parents Lack Coverage",
+          "stamp": 1797718230,
+          "url": "https://markets.financialcontent.com/pennwell.hydroworld/news/article/marketersmedia-2026-12-19-child-only-health-insurance-in-irving-options-when-parents-lack-coverage",
+          "summary": "Insurance4Dallas guides uninsured Irving parents through child health coverage options, including Texas Medicaid, CHIP, employer plans, and private child-only policies, helping families avoid coverage gaps and compare care needs before enrolling."
+        },
+        {
+          "title": "Irving PPO Health Insurance 2027: Networks, Costs & Enrollment Explained",
+          "stamp": 1797716262,
+          "url": "https://markets.financialcontent.com/pennwell.hydroworld/news/article/marketersmedia-2026-12-19-irving-ppo-health-insurance-2027-networks-costs-and-enrollment-explained",
+          "summary": "Insurance4Dallas (Irving) offers 2027 guidance on PPO networks, costs, and enrollment for Irving-area individuals and families, covering provider access, out-of-network billing, plan comparisons, and Marketplace deadlines running November 1, 2026 through January 15, 2027."
+        },
+        {
+          "title": "Irving Small Business Group Health Plans & Local Hospital Networks Explained",
+          "stamp": 1797715190,
+          "url": "https://markets.financialcontent.com/pennwell.hydroworld/news/article/marketersmedia-2026-12-19-irving-small-business-group-health-plans-and-local-hospital-networks-explained",
+          "summary": "Insurance4Dallas (Irving) helps small businesses compare group health plans and verify whether Irving-area hospital and provider networks, including Baylor Scott & White, Medical City Las Colinas, and Children's Medical Center Dallas, fit employee needs."
+        }
+      ]
+    },
+    "irving-BlogPosts": {
+      "checked": 1797875895,
+      "items": []
+    },
+    "irving-Podcasts": {
+      "checked": 1797875907,
+      "items": []
+    },
+    "irving-Slideshows": {
+      "checked": 1797875921,
+      "items": []
+    },
+    "irving-Infographics": {
+      "checked": 1797875933,
+      "items": []
+    },
+    "irving-VideoPrs": {
+      "checked": 1797875946,
+      "items": []
+    }
+  }
+}
