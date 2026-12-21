@@ -143,7 +143,7 @@ def previous(owner, now):
     seed=validate(json.loads((BASE/'seed.json').read_text(encoding='utf8')),now)
     if not owner or not re.fullmatch(r'[a-z0-9][a-z0-9-]{0,38}',owner):
         raise ValueError('Expected GitHub owner')
-    url='https://'+owner+'.github.io/i4d-news/news.json'
+    url='https://'+owner+'.github.io/news-and-media/news.json'
     try:
         state=validate(json.loads(fetch(url,MAX_JSON)),now)
         for key in SOURCES:
